@@ -33,6 +33,23 @@
     _eth_hdr_len;                                                                              \
 })
 
+#define PARSE_ETH_HDR_OR_PASS(_mem_start, _mem_end, _eth_offset, _eth_ptr) ({     \
+    size_t __ret = PARSE_ETH_HDR(_mem_start, _mem_end, _eth_offset, _eth_ptr);                  \
+    if (__ret <= 0){                                                                            \
+        return XDP_PASS;                                                                      \
+    }                                                                                           \
+    __ret;                                                                                      \
+})
+
+#define PARSE_ETH_HDR_OR_DROP(_mem_start, _mem_end, _eth_offset, _eth_ptr) ({     \
+    size_t __ret = PARSE_ETH_HDR(_mem_start, _mem_end, _eth_offset, _eth_ptr);                  \
+    if (__ret <= 0){                                                                            \
+        return XDP_DROP;                                                                      \
+    }                                                                                           \
+    __ret;                                                                                      \
+})
+
+
 /* Macro per parsare l'header IPv4.
  * La lunghezza viene calcolata dal campo IHL (moltiplicato per 4).
  */
@@ -49,7 +66,7 @@
     if (MEM_ACCESS_OK(__hdr_ptr, sizeof(struct iphdr), _mem_start, _mem_end)) {                \
          _ip_ptr = (struct iphdr *)__hdr_ptr;                                                  \
          _ip_hdr_len = _ip_ptr->ihl << 2; /* IHL * 4 */                                        \
-         if (_ip_hdr_len < 20 || !MEM_ACCESS_OK(__hdr_ptr, _ip_hdr_len, _mem_start, _mem_end)) { \
+         if (!MEM_ACCESS_OK(__hdr_ptr, _ip_hdr_len, _mem_start, _mem_end)) { \
              _ip_hdr_len = 0;                                                                  \
          }                                                                                   \
     }                                                                                        \

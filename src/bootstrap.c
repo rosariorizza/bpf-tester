@@ -19,14 +19,17 @@
 
 /* Nuova struttura per memorizzare i flag degli header parsati */
 struct header_info {
-	__u8 eth;
-	__u8 ip;
-	__u8 tcp;
-	__u8 udp;
-	__u8 arp;
-	__u8 icmp;
+    __u8 eth;
+    __u8 ip;
+    __u8 tcp;
+    __u8 udp;
+    __u8 arp;
+    __u8 icmp;
+    __be32 saddr;
+    __be16 src_port;
+    __be16 dst_port;
+    __u8 version;
 };
-
 static struct env {
 	bool verbose;
 	long min_duration_ms;
@@ -106,6 +109,8 @@ static void sig_handler(int sig)
 static int handle_event(void *ctx, void *data, size_t data_sz)
 {
 	struct header_info *info = data;
+	__u32 addr = info->saddr;
+	//if(!info->icmp) return 0;
 
 	printf("Parsed Headers:\n");
 	printf("  Ethernet: %s\n", info->eth ? "Yes" : "No");
@@ -113,7 +118,14 @@ static int handle_event(void *ctx, void *data, size_t data_sz)
 	printf("  TCP:      %s\n", info->tcp ? "Yes" : "No");
 	printf("  UDP:      %s\n", info->udp ? "Yes" : "No");
 	printf("  ARP:      %s\n", info->arp ? "Yes" : "No");
-	printf("  ICMP:     %s\n\n", info->icmp ? "Yes" : "No");
+	printf("  ICMP:     %s\n", info->icmp ? "Yes" : "No");
+	printf("  IPVERSION:     %d\n", info->version);
+	printf("  PORT IN:     %d\n", info->src_port);
+	printf("  PORT OUT:     %d\n", info->dst_port);
+	printf("  %u.%u.%u.%u  \n\n", (addr >> 24) & 0xFF, (addr >> 16) & 0xFF, (addr >> 8) & 0xFF, (addr & 0xFF));
+
+
+ 
 
 	return 0;
 }
@@ -141,6 +153,14 @@ int main(int argc, char **argv)
 	/* Set up libbpf errors and debug info callback */
 	libbpf_set_print(libbpf_print_fn);
 
+	char log_buf[64 * 1024];
+	LIBBPF_OPTS(bpf_object_open_opts, opts,
+		.kernel_log_buf = log_buf,
+		.kernel_log_size = sizeof(log_buf),
+		.kernel_log_level = 4,
+	);
+
+
 	/* Cleaner handling of Ctrl-C */
 	signal(SIGINT, sig_handler);
 	signal(SIGTERM, sig_handler);
@@ -154,10 +174,22 @@ int main(int argc, char **argv)
 
 	/* Load & verify BPF programs */
 	err = bootstrap_bpf__load(skel);
-	if (err) {
-		fprintf(stderr, "Failed to load and verify BPF skeleton\n");
-		goto cleanup;
+	// Print the verifier log
+	for (int i=0; i < sizeof(log_buf); i++) {
+		if (log_buf[i] == 0 && log_buf[i+1] == 0) {
+			break;
+		}
+		printf("%c", log_buf[i]);
 	}
+	if (err) {
+		printf("Failed to load BPF object\n");
+		bootstrap_bpf__destroy(skel);
+		return 1;
+	}
+	// if (err) {
+	// 	fprintf(stderr, "Failed to load and verify BPF skeleton\n");
+	// 	goto cleanup;
+	// }
 
 	/* Attach XDP program to interface */
 	skel->links.xdp_parser_func = bpf_program__attach_xdp(skel->progs.xdp_parser_func, interface_index);
