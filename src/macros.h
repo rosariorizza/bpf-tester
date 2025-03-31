@@ -66,7 +66,7 @@
     if (MEM_ACCESS_OK(__hdr_ptr, sizeof(struct iphdr), _mem_start, _mem_end)) {                \
          _ip_ptr = (struct iphdr *)__hdr_ptr;                                                  \
          _ip_hdr_len = _ip_ptr->ihl << 2; /* IHL * 4 */                                        \
-         if (!MEM_ACCESS_OK(__hdr_ptr, _ip_hdr_len, _mem_start, _mem_end)) { \
+         if (_ip_hdr_len < 20 || !MEM_ACCESS_OK(__hdr_ptr, _ip_hdr_len, _mem_start, _mem_end)) { \
              _ip_hdr_len = 0;                                                                  \
          }                                                                                   \
     }                                                                                        \
