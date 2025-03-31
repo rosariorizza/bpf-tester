@@ -40,7 +40,7 @@ static int handle_event(void *ctx, void *data, size_t data_sz)
 	struct header_info *info = data;
 	__u32 addr = info->saddr;
 	//if(!info->icmp) return 0;
-    if(info->src_port != 512) return 0;
+    //if(info->src_port != 512) return 0;
 
 
 	printf("Parsed Headers:\n");
