@@ -1,3 +1,5 @@
+all: build_broke_without_printk build_header_parser
+
 build_broke_without_printk:
 	make -C src/broke_without_printk
 
@@ -7,7 +9,8 @@ build_header_parser:
 
 
 clean:
-	make -C src clean
+	make -C src/broke_without_printk clean
+	make -C src/header_parser clean
 
 install:
 	apt-get -y install sudo
@@ -21,3 +24,4 @@ run_header_parser: install build_header_parser
 
 run_broke_without_printk: install build_broke_without_printk
 	sudo ./src/broke_without_printk/bootstrap lo
+
