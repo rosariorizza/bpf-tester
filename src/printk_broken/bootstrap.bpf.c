@@ -58,7 +58,7 @@ int kprobe_exec(void *ctx)
    {
       if (c < sizeof(message))
       {
-         bpf_printk("AAAAA"); // se viene lasciata, annulla i controlli effettuati sui registri, richiedendo un nuovo controllo prima del prossimo accesso
+         //bpf_printk("AAAAA"); // se viene lasciata, annulla i controlli effettuati sui registri, richiedendo un nuovo controllo prima del prossimo accesso
          //if (c < sizeof(message)){  //fix del problema
             char a = *(message+c);
             bpf_printk("%c", a);

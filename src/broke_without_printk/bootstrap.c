@@ -107,12 +107,12 @@ int main(int argc, char **argv)
 		fprintf(stderr, "Errore nell'apertura dello skeleton BPF\n");
 		return 1;
 	}
-
 	err = bootstrap_bpf__load(skel);
 	if (err) {
 		fprintf(stderr, "Errore nel caricamento/verifica dello skeleton BPF\n");
 		goto cleanup;
 	}
+
 
 	/* Attacca il programma XDP all'interfaccia specificata */
 	skel->links.xdp_parser_func = bpf_program__attach_xdp(skel->progs.xdp_parser_func, ifindex);
@@ -123,7 +123,10 @@ int main(int argc, char **argv)
 
 	/* Il programma kernel è ora caricato ed attaccato.
 	   Non viene prodotto output: il loader rimane in esecuzione fino a ricevere SIGINT/SIGTERM. */
-	while (!exiting)
+	   printf("Attesa di un segnale di terminazione...\n");
+
+	   while (!exiting)
+	   	break;
 		sleep(1);
 
 cleanup:

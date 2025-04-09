@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Debug broke without printk",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/src/broke_without_printk/bootstrap",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}/src/broke_without_printk",
+        "environment": [],
+        "externalConsole": true,
+        "miDebuggerPath": "/usr/bin/gdb",
+        "setupCommands": [
+          {
+            "description": "Abilita la stampa avanzata per gdb",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+          }
+        ],
+        "preLaunchTask": "",
+        "linux": {
+          "MIMode": "gdb"
+        },
+        "miDebuggerArgs": "",
+        "customLaunchSetupCommands": [],
+        "debugServerPath": "${workspaceFolder}/src/broke_without_printk/sudo_wrapper.sh"
+      }
+    ]
+  }
+  
