@@ -1,8 +1,10 @@
-all: build_broke_without_printk build_header_parser
+all: build_broke_without_printk build_header_parser build_broke_with_printk
 
 build_broke_without_printk:
 	make -C src/broke_without_printk
 
+build_broke_with_printk:
+	make -C src/broke_with_printk
 
 build_header_parser:
 	make -C src/header_parser
@@ -24,4 +26,7 @@ run_header_parser: install build_header_parser
 
 run_broke_without_printk: install build_broke_without_printk
 	sudo ./src/broke_without_printk/bootstrap lo
+
+run_broke_with_printk: 
+	sudo ./src/broke_with_printk/bootstrap
 
