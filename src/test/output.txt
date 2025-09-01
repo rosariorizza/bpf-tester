@@ -1,0 +1,737 @@
+libbpf: loading object 'bootstrap_bpf' from buffer
+libbpf: elf: section(3) xdp, size 1136, link 0, flags 6, type=1
+libbpf: sec 'xdp': found program 'intptrconv_demo' at insn offset 0 (0 bytes), code size 142 insns (1136 bytes)
+libbpf: elf: section(4) .relxdp, size 384, link 12, flags 40, type=9
+libbpf: elf: section(5) license, size 4, link 0, flags 3, type=1
+libbpf: license of bootstrap_bpf is GPL
+libbpf: elf: section(6) .rodata, size 1274, link 0, flags 2, type=1
+libbpf: elf: section(7) .BTF, size 4667, link 0, flags 0, type=1
+libbpf: elf: section(9) .BTF.ext, size 652, link 0, flags 0, type=1
+libbpf: elf: section(12) .symtab, size 864, link 1, flags 0, type=2
+libbpf: looking for externs among 36 symbols...
+libbpf: collected 0 externs total
+libbpf: map 'bootstra.rodata' (global data): at sec_idx 6, offset 0, flags 80.
+libbpf: map 0 is "bootstra.rodata"
+libbpf: sec '.relxdp': collecting relocation for section(3) 'xdp'
+libbpf: sec '.relxdp': relo #0: insn #2 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 2
+libbpf: sec '.relxdp': relo #1: insn #8 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 8
+libbpf: sec '.relxdp': relo #2: insn #13 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 13
+libbpf: sec '.relxdp': relo #3: insn #20 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 20
+libbpf: sec '.relxdp': relo #4: insn #26 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 26
+libbpf: sec '.relxdp': relo #5: insn #31 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 31
+libbpf: sec '.relxdp': relo #6: insn #35 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 35
+libbpf: sec '.relxdp': relo #7: insn #44 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 44
+libbpf: sec '.relxdp': relo #8: insn #50 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 50
+libbpf: sec '.relxdp': relo #9: insn #57 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 57
+libbpf: sec '.relxdp': relo #10: insn #63 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 63
+libbpf: sec '.relxdp': relo #11: insn #71 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 71
+libbpf: sec '.relxdp': relo #12: insn #77 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 77
+libbpf: sec '.relxdp': relo #13: insn #85 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 85
+libbpf: sec '.relxdp': relo #14: insn #89 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 89
+libbpf: sec '.relxdp': relo #15: insn #93 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 93
+libbpf: sec '.relxdp': relo #16: insn #99 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 99
+libbpf: sec '.relxdp': relo #17: insn #103 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 103
+libbpf: sec '.relxdp': relo #18: insn #107 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 107
+libbpf: sec '.relxdp': relo #19: insn #112 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 112
+libbpf: sec '.relxdp': relo #20: insn #117 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 117
+libbpf: sec '.relxdp': relo #21: insn #123 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 123
+libbpf: sec '.relxdp': relo #22: insn #128 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 128
+libbpf: sec '.relxdp': relo #23: insn #135 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 135
+libbpf: object 'bootstrap_bpf': failed (-22) to create BPF token from '/sys/fs/bpf', skipping optional step...
+libbpf: loaded kernel BTF from '/sys/kernel/btf/vmlinux'
+libbpf: sec 'xdp': found 2 CO-RE relocations
+libbpf: CO-RE relocating [2] struct xdp_md: found target candidate [8216] struct xdp_md in [vmlinux]
+libbpf: prog 'intptrconv_demo': relo #0: <byte_off> [2] struct xdp_md.data_end (0:1 @ offset 4)
+libbpf: prog 'intptrconv_demo': relo #0: matching candidate #0 <byte_off> [8216] struct xdp_md.data_end (0:1 @ offset 4)
+libbpf: prog 'intptrconv_demo': relo #0: patched insn #0 (LDX/ST/STX) off 4 -> 4
+libbpf: prog 'intptrconv_demo': relo #1: <byte_off> [2] struct xdp_md.data (0:0 @ offset 0)
+libbpf: prog 'intptrconv_demo': relo #1: matching candidate #0 <byte_off> [8216] struct xdp_md.data (0:0 @ offset 0)
+libbpf: prog 'intptrconv_demo': relo #1: patched insn #1 (LDX/ST/STX) off 0 -> 0
+libbpf: map 'bootstra.rodata': created successfully, fd=3
+EXTERNAL_LOG_LEVEL: 2
+libbpf: prog 'intptrconv_demo': -- BEGIN PROG LOAD LOG --
+func#0 @0
+0: R1=ctx() R10=fp0
+; void *data_end = (void *)(long)ctx->data_end;
+0: (61) r6 = *(u32 *)(r1 +4)          ; R1=ctx() R6_w=pkt_end()
+; bpf_printk("RESEARCH: Truncated data ptr %p to 0x%x", data, data_base_truncated);
+1: (61) r8 = *(u32 *)(r1 +0)          ; R1=ctx() R8_w=pkt(r=0)
+2: (18) r1 = 0xffff9c531b8be950       ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274)
+4: (b7) r2 = 40                       ; R2_w=40
+5: (bf) r3 = r8                       ; R3_w=pkt(r=0) R8_w=pkt(r=0)
+6: (bf) r4 = r8                       ; R4_w=pkt(r=0) R8_w=pkt(r=0)
+7: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 7 first_idx 0 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 6: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 5: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 4: (b7) r2 = 40
+8: R0_w=scalar()
+; bpf_printk("RESEARCH: Lost %lu bytes of address information",
+8: (18) r1 = 0xffff9c531b8be978       ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=40)
+10: (b7) r2 = 48                      ; R2_w=48
+11: (b7) r3 = 0                       ; R3_w=0
+12: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 12 first_idx 0 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 11: (b7) r3 = 0
+mark_precise: frame0: regs=r2 stack= before 10: (b7) r2 = 48
+13: R0=scalar()
+; bpf_printk("RESEARCH 3A: Converted truncated value to scalar: 0x%lx", reconstructed_addr);
+13: (18) r1 = 0xffff9c531b8be9a8      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=88)
+15: (b7) r2 = 56                      ; R2_w=56
+16: (bf) r3 = r8                      ; R3_w=pkt(r=0) R8=pkt(r=0)
+17: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 17 first_idx 13 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 16: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 15: (b7) r2 = 56
+18: R0_w=scalar()
+; reconstructed_addr += payload_offset;
+18: (bf) r7 = r8                      ; R7_w=pkt(r=0) R8=pkt(r=0)
+19: (07) r7 += 54                     ; R7_w=pkt(off=54,r=0)
+; bpf_printk("RESEARCH 3B: Added offset %u, new addr: 0x%lx", payload_offset, reconstructed_addr);
+20: (18) r1 = 0xffff9c531b8be9e0      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=144)
+22: (b7) r2 = 46                      ; R2_w=46
+23: (b7) r3 = 54                      ; R3_w=54
+24: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=0) R7_w=pkt(off=54,r=0)
+25: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 25 first_idx 13 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 24: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 23: (b7) r3 = 54
+mark_precise: frame0: regs=r2 stack= before 22: (b7) r2 = 46
+26: R0=scalar()
+; bpf_printk("RESEARCH 3C: Reconstructed pointer: %p", calculated_ptr);
+26: (18) r1 = 0xffff9c531b8bea0e      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=190)
+28: (b7) r2 = 39                      ; R2_w=39
+29: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+30: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 30 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 29: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 28: (b7) r2 = 39
+31: R0_w=scalar()
+; bpf_printk("RESEARCH 5: Analyzing memory layout confusion...");
+31: (18) r1 = 0xffff9c531b8bea35      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=229)
+33: (b7) r2 = 49                      ; R2_w=49
+34: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 34 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 33: (b7) r2 = 49
+35: R0_w=scalar()
+; bpf_printk("RESEARCH 5: original_data=%p, calculated_ptr=%p, diff=%ld",
+35: (18) r1 = 0xffff9c531b8bea66      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=278)
+37: (b7) r2 = 58                      ; R2_w=58
+38: (bf) r3 = r8                      ; R3_w=pkt(r=0) R8=pkt(r=0)
+39: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+40: (b7) r5 = 54                      ; R5_w=54
+41: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 41 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 40: (b7) r5 = 54
+mark_precise: frame0: regs=r2 stack= before 39: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 38: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 37: (b7) r2 = 58
+42: R0=scalar()
+; bpf_printk("DIAGNOSTIC: data_end=%p, packet_size=%ld bytes",
+42: (bf) r9 = r6                      ; R6=pkt_end() R9_w=pkt_end()
+43: (1f) r9 -= r8                     ; R8=pkt(r=0) R9_w=scalar()
+44: (18) r1 = 0xffff9c531b8beaa0      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=336)
+46: (b7) r2 = 47                      ; R2_w=47
+47: (bf) r3 = r6                      ; R3_w=pkt_end() R6=pkt_end()
+48: (bf) r4 = r9                      ; R4_w=scalar(id=1) R9_w=scalar(id=1)
+49: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 49 first_idx 42 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 48: (bf) r4 = r9
+mark_precise: frame0: regs=r2 stack= before 47: (bf) r3 = r6
+mark_precise: frame0: regs=r2 stack= before 46: (b7) r2 = 47
+50: R0_w=scalar()
+; bpf_printk("DIAGNOSTIC: calculated_ptr=%p, offset_from_data=%ld",
+50: (18) r1 = 0xffff9c531b8beacf      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=383)
+52: (b7) r2 = 52                      ; R2_w=52
+53: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+54: (b7) r4 = 54                      ; R4_w=54
+55: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 55 first_idx 42 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 54: (b7) r4 = 54
+mark_precise: frame0: regs=r2 stack= before 53: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 52: (b7) r2 = 52
+56: R0=scalar()
+; } else if (addr_diff > (unsigned long)(data_end - data)) {
+56: (25) if r9 > 0x35 goto pc+6       ; R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f))
+; bpf_printk("DIAGNOSTIC: Outside packet bounds but same memory region, diff=0x%lx", addr_diff);
+57: (18) r1 = 0xffff9c531b8beb03      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=435)
+59: (b7) r2 = 69                      ; R2_w=69
+60: (b7) r3 = 54                      ; R3_w=54
+61: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 61 first_idx 56 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 60: (b7) r3 = 54
+mark_precise: frame0: regs=r2 stack= before 59: (b7) r2 = 69
+62: R0_w=scalar()
+62: (05) goto pc+4
+; if (calculated_ptr + 4 <= data_end) {
+67: (bf) r8 = r7                      ; R7=pkt(off=54,r=0) R8_w=pkt(off=54,r=0)
+68: (07) r8 += 4                      ; R8=pkt(off=58,r=0)
+; if (calculated_ptr + 4 <= data_end) {
+69: (2d) if r8 > r6 goto pc+23        ; R6=pkt_end() R8=pkt(off=58,r=58)
+; bpf_printk("EXPLOIT SUCCESS: VERIFIER BYPASS - INFORMATION DISCLOSURE at %p = 0x%x",
+70: (61) r4 = *(u32 *)(r7 +0)         ; R4_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R7=pkt(off=54,r=58)
+71: (18) r1 = 0xffff9c531b8beb7f      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=559)
+73: (b7) r2 = 71                      ; R2_w=71
+74: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=58) R7=pkt(off=54,r=58)
+75: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 75 first_idx 69 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 74: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 73: (b7) r2 = 71
+76: R0_w=scalar()
+; bpf_printk("EXPLOIT LEAKED DATA: 0x%x from unauthorized kernel addr %p",
+76: (61) r3 = *(u32 *)(r7 +0)         ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R7=pkt(off=54,r=58)
+77: (18) r1 = 0xffff9c531b8bebc6      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=630)
+79: (b7) r2 = 59                      ; R2_w=59
+80: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=58) R7=pkt(off=54,r=58)
+81: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 81 first_idx 69 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 80: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 79: (b7) r2 = 59
+82: R0=scalar()
+82: (b7) r1 = 0                       ; R1_w=0
+; if ((unsigned long)calculated_ptr < (unsigned long)data ||
+83: (55) if r1 != 0x0 goto pc+1
+mark_precise: frame0: last_idx 83 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r1 stack= before 82: (b7) r1 = 0
+83: R1_w=0
+84: (2d) if r6 > r7 goto pc+43        ; R6=pkt_end() R7=pkt(off=54,r=0xffffffffffffffff)
+; bpf_printk("EXPLOIT CRITICAL: Reading OUTSIDE original packet boundaries!");
+85: (18) r1 = 0xffff9c531b8bec01      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=689)
+87: (b7) r2 = 62                      ; R2_w=62
+88: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 88 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 87: (b7) r2 = 62
+89: R0_w=scalar()
+; bpf_printk("EXPLOIT IMPACT: This is REAL information disclosure from kernel memory!");
+89: (18) r1 = 0xffff9c531b8bec3f      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=751)
+91: (b7) r2 = 72                      ; R2_w=72
+92: (05) goto pc+38
+; 
+131: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 131 first_idx 131 subseq_idx -1 
+mark_precise: frame0: parent state regs=r2 stack=:  R0_w=scalar() R1_rw=map_value(map=bootstra.rodata,ks=4,vs=1274,off=751) R2_rw=P72 R6=pkt_end() R7=pkt(off=54,r=0xffffffffffffffff) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+mark_precise: frame0: last_idx 92 first_idx 82 subseq_idx 131 
+mark_precise: frame0: regs=r2 stack= before 92: (05) goto pc+38
+mark_precise: frame0: regs=r2 stack= before 91: (b7) r2 = 72
+132: R0_w=scalar()
+; if (calculated_ptr + 8 <= data_end) {
+132: (07) r7 += 8                     ; R7_w=pkt(off=62,r=0xffffffffffffffff)
+; if (calculated_ptr + 8 <= data_end) {
+133: (2d) if r7 > r6 goto pc+6        ; R6=pkt_end() R7_w=pkt(off=62,r=62)
+; bpf_printk("EXPLOIT ADDITIONAL LEAK: 0x%x from addr %p",
+134: (61) r3 = *(u32 *)(r8 +0)        ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R8=pkt(off=58,r=62)
+135: (18) r1 = 0xffff9c531b8becce     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=894)
+137: (b7) r2 = 43                     ; R2_w=43
+138: (bf) r4 = r8                     ; R4_w=pkt(off=58,r=62) R8=pkt(off=58,r=62)
+139: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 139 first_idx 131 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 138: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 137: (b7) r2 = 43
+140: R0=scalar()
+; return XDP_PASS;
+140: (b7) r0 = 2                      ; R0_w=2
+141: (95) exit
+
+from 133 to 140: safe
+
+from 84 to 128: R0=scalar() R1_w=0 R6=pkt_end() R7=pkt(off=54,r=58) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+128: R0=scalar() R1_w=0 R6=pkt_end() R7=pkt(off=54,r=58) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+; bpf_printk("EXPLOIT NOTE: Reading within packet but wrong offset due to truncation");
+128: (18) r1 = 0xffff9c531b8bec87     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=823)
+130: (b7) r2 = 71                     ; R2_w=71
+; 
+131: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 131 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 130: (b7) r2 = 71
+132: R0_w=scalar()
+; if (calculated_ptr + 8 <= data_end) {
+132: (07) r7 += 8                     ; R7_w=pkt(off=62,r=58)
+; if (calculated_ptr + 8 <= data_end) {
+133: (2d) if r7 > r6 goto pc+6        ; R6=pkt_end() R7_w=pkt(off=62,r=62)
+; bpf_printk("EXPLOIT ADDITIONAL LEAK: 0x%x from addr %p",
+134: (61) r3 = *(u32 *)(r8 +0)        ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R8=pkt(off=58,r=62)
+135: (18) r1 = 0xffff9c531b8becce     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=894)
+137: (b7) r2 = 43                     ; R2_w=43
+138: (bf) r4 = r8                     ; R4_w=pkt(off=58,r=62) R8=pkt(off=58,r=62)
+139: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 139 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 138: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 137: (b7) r2 = 43
+140: safe
+
+from 133 to 140: safe
+
+from 69 to 93: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(off=58,r=0xfffffffffffffffe) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+93: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(off=58,r=0xfffffffffffffffe) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+; bpf_printk("EXPLOIT BOUNDS EXCEEDED: Truncated ptr %p outside bounds (data_end=%p)",
+93: (18) r1 = 0xffff9c531b8becf9      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=937)
+95: (b7) r2 = 71                      ; R2_w=71
+96: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+97: (bf) r4 = r6                      ; R4_w=pkt_end() R6=pkt_end()
+98: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 98 first_idx 93 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 97: (bf) r4 = r6
+mark_precise: frame0: regs=r2 stack= before 96: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 95: (b7) r2 = 71
+99: R0_w=scalar()
+; bpf_printk("EXPLOIT NOTE: This proves truncation attack worked - ptr too far wrong");
+99: (18) r1 = 0xffff9c531b8bed40      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1008)
+101: (b7) r2 = 71                     ; R2_w=71
+102: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 102 first_idx 93 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 101: (b7) r2 = 71
+103: R0=scalar()
+; bpf_printk("DIAGNOSTIC: Bounds check FAILED because:");
+103: (18) r1 = 0xffff9c531b8bed87     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1079)
+105: (b7) r2 = 41                     ; R2_w=41
+106: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 106 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 105: (b7) r2 = 41
+107: R0_w=scalar()
+; bpf_printk("  - calculated_ptr + 4 = %p", calculated_ptr + 4);
+107: (18) r1 = 0xffff9c531b8bedb0     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1120)
+109: (b7) r2 = 28                     ; R2_w=28
+110: (bf) r3 = r8                     ; R3_w=pkt(off=58,r=0xfffffffffffffffe) R8=pkt(off=58,r=0xfffffffffffffffe)
+111: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 111 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 110: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 109: (b7) r2 = 28
+112: R0_w=scalar()
+; bpf_printk("  - data_end = %p", data_end);
+112: (18) r1 = 0xffff9c531b8bedcc     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1148)
+114: (b7) r2 = 18                     ; R2_w=18
+115: (bf) r3 = r6                     ; R3_w=pkt_end() R6=pkt_end()
+116: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 116 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 115: (bf) r3 = r6
+mark_precise: frame0: regs=r2 stack= before 114: (b7) r2 = 18
+117: R0=scalar()
+; bpf_printk("  - Condition: %p <= %p is FALSE", calculated_ptr + 4, data_end);
+117: (18) r1 = 0xffff9c531b8bedde     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1166)
+119: (b7) r2 = 33                     ; R2_w=33
+120: (bf) r3 = r8                     ; R3_w=pkt(off=58,r=0xfffffffffffffffe) R8=pkt(off=58,r=0xfffffffffffffffe)
+121: (bf) r4 = r6                     ; R4_w=pkt_end() R6=pkt_end()
+122: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 122 first_idx 117 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 121: (bf) r4 = r6
+mark_precise: frame0: regs=r2 stack= before 120: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 119: (b7) r2 = 33
+123: R0_w=scalar()
+; bpf_printk("DIAGNOSTIC: This is GOOD for security - verifier caught the wrong pointer!");
+123: (18) r1 = 0xffff9c531b8bedff     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1199)
+125: (b7) r2 = 75                     ; R2_w=75
+126: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 126 first_idx 117 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 125: (b7) r2 = 75
+127: R0=scalar()
+127: (05) goto pc+12
+140: safe
+
+from 56 to 63: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(r=0) R9=scalar(id=1,umin=54) R10=fp0
+63: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(r=0) R9=scalar(id=1,umin=54) R10=fp0
+; bpf_printk("DIAGNOSTIC: Within reasonable range of original packet");
+63: (18) r1 = 0xffff9c531b8beb48      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=504)
+65: (b7) r2 = 55                      ; R2_w=55
+66: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 66 first_idx 56 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 65: (b7) r2 = 55
+67: R0_w=scalar()
+; if (calculated_ptr + 4 <= data_end) {
+67: (bf) r8 = r7                      ; R7=pkt(off=54,r=0) R8_w=pkt(off=54,r=0)
+68: (07) r8 += 4
+69: safe
+processed 133 insns (limit 1000000) max_states_per_insn 1 total_states 12 peak_states 12 mark_read 3
+-- END PROG LOAD LOG --
+Successfully started! Please run `sudo cat /sys/kernel/debug/tracing/trace_pipe` to see output of the BPF programs.
+...^Cvm-admin@ebpf-rizza:~/tests/bpf-tester/src/test$ sudo ./bootstrap 2>&1 >  output.txt
+libbpf: loading object 'bootstrap_bpf' from buffer
+libbpf: elf: section(3) xdp, size 1136, link 0, flags 6, type=1
+libbpf: sec 'xdp': found program 'intptrconv_demo' at insn offset 0 (0 bytes), code size 142 insns (1136 bytes)
+libbpf: elf: section(4) .relxdp, size 384, link 12, flags 40, type=9
+libbpf: elf: section(5) license, size 4, link 0, flags 3, type=1
+libbpf: license of bootstrap_bpf is GPL
+libbpf: elf: section(6) .rodata, size 1274, link 0, flags 2, type=1
+libbpf: elf: section(7) .BTF, size 4667, link 0, flags 0, type=1
+libbpf: elf: section(9) .BTF.ext, size 652, link 0, flags 0, type=1
+libbpf: elf: section(12) .symtab, size 864, link 1, flags 0, type=2
+libbpf: looking for externs among 36 symbols...
+libbpf: collected 0 externs total
+libbpf: map 'bootstra.rodata' (global data): at sec_idx 6, offset 0, flags 80.
+libbpf: map 0 is "bootstra.rodata"
+libbpf: sec '.relxdp': collecting relocation for section(3) 'xdp'
+libbpf: sec '.relxdp': relo #0: insn #2 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 2
+libbpf: sec '.relxdp': relo #1: insn #8 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 8
+libbpf: sec '.relxdp': relo #2: insn #13 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 13
+libbpf: sec '.relxdp': relo #3: insn #20 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 20
+libbpf: sec '.relxdp': relo #4: insn #26 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 26
+libbpf: sec '.relxdp': relo #5: insn #31 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 31
+libbpf: sec '.relxdp': relo #6: insn #35 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 35
+libbpf: sec '.relxdp': relo #7: insn #44 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 44
+libbpf: sec '.relxdp': relo #8: insn #50 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 50
+libbpf: sec '.relxdp': relo #9: insn #57 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 57
+libbpf: sec '.relxdp': relo #10: insn #63 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 63
+libbpf: sec '.relxdp': relo #11: insn #71 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 71
+libbpf: sec '.relxdp': relo #12: insn #77 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 77
+libbpf: sec '.relxdp': relo #13: insn #85 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 85
+libbpf: sec '.relxdp': relo #14: insn #89 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 89
+libbpf: sec '.relxdp': relo #15: insn #93 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 93
+libbpf: sec '.relxdp': relo #16: insn #99 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 99
+libbpf: sec '.relxdp': relo #17: insn #103 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 103
+libbpf: sec '.relxdp': relo #18: insn #107 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 107
+libbpf: sec '.relxdp': relo #19: insn #112 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 112
+libbpf: sec '.relxdp': relo #20: insn #117 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 117
+libbpf: sec '.relxdp': relo #21: insn #123 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 123
+libbpf: sec '.relxdp': relo #22: insn #128 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 128
+libbpf: sec '.relxdp': relo #23: insn #135 against '.rodata'
+libbpf: prog 'intptrconv_demo': found data map 0 (bootstra.rodata, sec 6, off 0) for insn 135
+libbpf: object 'bootstrap_bpf': failed (-22) to create BPF token from '/sys/fs/bpf', skipping optional step...
+libbpf: loaded kernel BTF from '/sys/kernel/btf/vmlinux'
+libbpf: sec 'xdp': found 2 CO-RE relocations
+libbpf: CO-RE relocating [2] struct xdp_md: found target candidate [8216] struct xdp_md in [vmlinux]
+libbpf: prog 'intptrconv_demo': relo #0: <byte_off> [2] struct xdp_md.data_end (0:1 @ offset 4)
+libbpf: prog 'intptrconv_demo': relo #0: matching candidate #0 <byte_off> [8216] struct xdp_md.data_end (0:1 @ offset 4)
+libbpf: prog 'intptrconv_demo': relo #0: patched insn #0 (LDX/ST/STX) off 4 -> 4
+libbpf: prog 'intptrconv_demo': relo #1: <byte_off> [2] struct xdp_md.data (0:0 @ offset 0)
+libbpf: prog 'intptrconv_demo': relo #1: matching candidate #0 <byte_off> [8216] struct xdp_md.data (0:0 @ offset 0)
+libbpf: prog 'intptrconv_demo': relo #1: patched insn #1 (LDX/ST/STX) off 0 -> 0
+libbpf: map 'bootstra.rodata': created successfully, fd=3
+libbpf: prog 'intptrconv_demo': -- BEGIN PROG LOAD LOG --
+func#0 @0
+0: R1=ctx() R10=fp0
+; void *data_end = (void *)(long)ctx->data_end;
+0: (61) r6 = *(u32 *)(r1 +4)          ; R1=ctx() R6_w=pkt_end()
+; bpf_printk("RESEARCH: Truncated data ptr %p to 0x%x", data, data_base_truncated);
+1: (61) r8 = *(u32 *)(r1 +0)          ; R1=ctx() R8_w=pkt(r=0)
+2: (18) r1 = 0xffff9c531b8be950       ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274)
+4: (b7) r2 = 40                       ; R2_w=40
+5: (bf) r3 = r8                       ; R3_w=pkt(r=0) R8_w=pkt(r=0)
+6: (bf) r4 = r8                       ; R4_w=pkt(r=0) R8_w=pkt(r=0)
+7: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 7 first_idx 0 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 6: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 5: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 4: (b7) r2 = 40
+8: R0_w=scalar()
+; bpf_printk("RESEARCH: Lost %lu bytes of address information",
+8: (18) r1 = 0xffff9c531b8be978       ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=40)
+10: (b7) r2 = 48                      ; R2_w=48
+11: (b7) r3 = 0                       ; R3_w=0
+12: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 12 first_idx 0 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 11: (b7) r3 = 0
+mark_precise: frame0: regs=r2 stack= before 10: (b7) r2 = 48
+13: R0=scalar()
+; bpf_printk("RESEARCH 3A: Converted truncated value to scalar: 0x%lx", reconstructed_addr);
+13: (18) r1 = 0xffff9c531b8be9a8      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=88)
+15: (b7) r2 = 56                      ; R2_w=56
+16: (bf) r3 = r8                      ; R3_w=pkt(r=0) R8=pkt(r=0)
+17: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 17 first_idx 13 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 16: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 15: (b7) r2 = 56
+18: R0_w=scalar()
+; reconstructed_addr += payload_offset;
+18: (bf) r7 = r8                      ; R7_w=pkt(r=0) R8=pkt(r=0)
+19: (07) r7 += 54                     ; R7_w=pkt(off=54,r=0)
+; bpf_printk("RESEARCH 3B: Added offset %u, new addr: 0x%lx", payload_offset, reconstructed_addr);
+20: (18) r1 = 0xffff9c531b8be9e0      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=144)
+22: (b7) r2 = 46                      ; R2_w=46
+23: (b7) r3 = 54                      ; R3_w=54
+24: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=0) R7_w=pkt(off=54,r=0)
+25: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 25 first_idx 13 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 24: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 23: (b7) r3 = 54
+mark_precise: frame0: regs=r2 stack= before 22: (b7) r2 = 46
+26: R0=scalar()
+; bpf_printk("RESEARCH 3C: Reconstructed pointer: %p", calculated_ptr);
+26: (18) r1 = 0xffff9c531b8bea0e      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=190)
+28: (b7) r2 = 39                      ; R2_w=39
+29: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+30: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 30 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 29: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 28: (b7) r2 = 39
+31: R0_w=scalar()
+; bpf_printk("RESEARCH 5: Analyzing memory layout confusion...");
+31: (18) r1 = 0xffff9c531b8bea35      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=229)
+33: (b7) r2 = 49                      ; R2_w=49
+34: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 34 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 33: (b7) r2 = 49
+35: R0_w=scalar()
+; bpf_printk("RESEARCH 5: original_data=%p, calculated_ptr=%p, diff=%ld",
+35: (18) r1 = 0xffff9c531b8bea66      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=278)
+37: (b7) r2 = 58                      ; R2_w=58
+38: (bf) r3 = r8                      ; R3_w=pkt(r=0) R8=pkt(r=0)
+39: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+40: (b7) r5 = 54                      ; R5_w=54
+41: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 41 first_idx 26 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 40: (b7) r5 = 54
+mark_precise: frame0: regs=r2 stack= before 39: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 38: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 37: (b7) r2 = 58
+42: R0=scalar()
+; bpf_printk("DIAGNOSTIC: data_end=%p, packet_size=%ld bytes",
+42: (bf) r9 = r6                      ; R6=pkt_end() R9_w=pkt_end()
+43: (1f) r9 -= r8                     ; R8=pkt(r=0) R9_w=scalar()
+44: (18) r1 = 0xffff9c531b8beaa0      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=336)
+46: (b7) r2 = 47                      ; R2_w=47
+47: (bf) r3 = r6                      ; R3_w=pkt_end() R6=pkt_end()
+48: (bf) r4 = r9                      ; R4_w=scalar(id=1) R9_w=scalar(id=1)
+49: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 49 first_idx 42 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 48: (bf) r4 = r9
+mark_precise: frame0: regs=r2 stack= before 47: (bf) r3 = r6
+mark_precise: frame0: regs=r2 stack= before 46: (b7) r2 = 47
+50: R0_w=scalar()
+; bpf_printk("DIAGNOSTIC: calculated_ptr=%p, offset_from_data=%ld",
+50: (18) r1 = 0xffff9c531b8beacf      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=383)
+52: (b7) r2 = 52                      ; R2_w=52
+53: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+54: (b7) r4 = 54                      ; R4_w=54
+55: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 55 first_idx 42 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 54: (b7) r4 = 54
+mark_precise: frame0: regs=r2 stack= before 53: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 52: (b7) r2 = 52
+56: R0=scalar()
+; } else if (addr_diff > (unsigned long)(data_end - data)) {
+56: (25) if r9 > 0x35 goto pc+6       ; R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f))
+; bpf_printk("DIAGNOSTIC: Outside packet bounds but same memory region, diff=0x%lx", addr_diff);
+57: (18) r1 = 0xffff9c531b8beb03      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=435)
+59: (b7) r2 = 69                      ; R2_w=69
+60: (b7) r3 = 54                      ; R3_w=54
+61: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 61 first_idx 56 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 60: (b7) r3 = 54
+mark_precise: frame0: regs=r2 stack= before 59: (b7) r2 = 69
+62: R0_w=scalar()
+62: (05) goto pc+4
+; if (calculated_ptr + 4 <= data_end) {
+67: (bf) r8 = r7                      ; R7=pkt(off=54,r=0) R8_w=pkt(off=54,r=0)
+68: (07) r8 += 4                      ; R8=pkt(off=58,r=0)
+; if (calculated_ptr + 4 <= data_end) {
+69: (2d) if r8 > r6 goto pc+23        ; R6=pkt_end() R8=pkt(off=58,r=58)
+; bpf_printk("EXPLOIT SUCCESS: VERIFIER BYPASS - INFORMATION DISCLOSURE at %p = 0x%x",
+70: (61) r4 = *(u32 *)(r7 +0)         ; R4_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R7=pkt(off=54,r=58)
+71: (18) r1 = 0xffff9c531b8beb7f      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=559)
+73: (b7) r2 = 71                      ; R2_w=71
+74: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=58) R7=pkt(off=54,r=58)
+75: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 75 first_idx 69 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 74: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 73: (b7) r2 = 71
+76: R0_w=scalar()
+; bpf_printk("EXPLOIT LEAKED DATA: 0x%x from unauthorized kernel addr %p",
+76: (61) r3 = *(u32 *)(r7 +0)         ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R7=pkt(off=54,r=58)
+77: (18) r1 = 0xffff9c531b8bebc6      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=630)
+79: (b7) r2 = 59                      ; R2_w=59
+80: (bf) r4 = r7                      ; R4_w=pkt(off=54,r=58) R7=pkt(off=54,r=58)
+81: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 81 first_idx 69 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 80: (bf) r4 = r7
+mark_precise: frame0: regs=r2 stack= before 79: (b7) r2 = 59
+82: R0=scalar()
+82: (b7) r1 = 0                       ; R1_w=0
+; if ((unsigned long)calculated_ptr < (unsigned long)data ||
+83: (55) if r1 != 0x0 goto pc+1
+mark_precise: frame0: last_idx 83 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r1 stack= before 82: (b7) r1 = 0
+83: R1_w=0
+84: (2d) if r6 > r7 goto pc+43        ; R6=pkt_end() R7=pkt(off=54,r=0xffffffffffffffff)
+; bpf_printk("EXPLOIT CRITICAL: Reading OUTSIDE original packet boundaries!");
+85: (18) r1 = 0xffff9c531b8bec01      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=689)
+87: (b7) r2 = 62                      ; R2_w=62
+88: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 88 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 87: (b7) r2 = 62
+89: R0_w=scalar()
+; bpf_printk("EXPLOIT IMPACT: This is REAL information disclosure from kernel memory!");
+89: (18) r1 = 0xffff9c531b8bec3f      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=751)
+91: (b7) r2 = 72                      ; R2_w=72
+92: (05) goto pc+38
+; 
+131: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 131 first_idx 131 subseq_idx -1 
+mark_precise: frame0: parent state regs=r2 stack=:  R0_w=scalar() R1_rw=map_value(map=bootstra.rodata,ks=4,vs=1274,off=751) R2_rw=P72 R6=pkt_end() R7=pkt(off=54,r=0xffffffffffffffff) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+mark_precise: frame0: last_idx 92 first_idx 82 subseq_idx 131 
+mark_precise: frame0: regs=r2 stack= before 92: (05) goto pc+38
+mark_precise: frame0: regs=r2 stack= before 91: (b7) r2 = 72
+132: R0_w=scalar()
+; if (calculated_ptr + 8 <= data_end) {
+132: (07) r7 += 8                     ; R7_w=pkt(off=62,r=0xffffffffffffffff)
+; if (calculated_ptr + 8 <= data_end) {
+133: (2d) if r7 > r6 goto pc+6        ; R6=pkt_end() R7_w=pkt(off=62,r=62)
+; bpf_printk("EXPLOIT ADDITIONAL LEAK: 0x%x from addr %p",
+134: (61) r3 = *(u32 *)(r8 +0)        ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R8=pkt(off=58,r=62)
+135: (18) r1 = 0xffff9c531b8becce     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=894)
+137: (b7) r2 = 43                     ; R2_w=43
+138: (bf) r4 = r8                     ; R4_w=pkt(off=58,r=62) R8=pkt(off=58,r=62)
+139: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 139 first_idx 131 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 138: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 137: (b7) r2 = 43
+140: R0=scalar()
+; return XDP_PASS;
+140: (b7) r0 = 2                      ; R0_w=2
+141: (95) exit
+
+from 133 to 140: safe
+
+from 84 to 128: R0=scalar() R1_w=0 R6=pkt_end() R7=pkt(off=54,r=58) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+128: R0=scalar() R1_w=0 R6=pkt_end() R7=pkt(off=54,r=58) R8=pkt(off=58,r=58) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+; bpf_printk("EXPLOIT NOTE: Reading within packet but wrong offset due to truncation");
+128: (18) r1 = 0xffff9c531b8bec87     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=823)
+130: (b7) r2 = 71                     ; R2_w=71
+; 
+131: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 131 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 130: (b7) r2 = 71
+132: R0_w=scalar()
+; if (calculated_ptr + 8 <= data_end) {
+132: (07) r7 += 8                     ; R7_w=pkt(off=62,r=58)
+; if (calculated_ptr + 8 <= data_end) {
+133: (2d) if r7 > r6 goto pc+6        ; R6=pkt_end() R7_w=pkt(off=62,r=62)
+; bpf_printk("EXPLOIT ADDITIONAL LEAK: 0x%x from addr %p",
+134: (61) r3 = *(u32 *)(r8 +0)        ; R3_w=scalar(smin=0,smax=umax=0xffffffff,var_off=(0x0; 0xffffffff)) R8=pkt(off=58,r=62)
+135: (18) r1 = 0xffff9c531b8becce     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=894)
+137: (b7) r2 = 43                     ; R2_w=43
+138: (bf) r4 = r8                     ; R4_w=pkt(off=58,r=62) R8=pkt(off=58,r=62)
+139: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 139 first_idx 82 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 138: (bf) r4 = r8
+mark_precise: frame0: regs=r2 stack= before 137: (b7) r2 = 43
+140: safe
+
+from 133 to 140: safe
+
+from 69 to 93: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(off=58,r=0xfffffffffffffffe) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+93: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(off=58,r=0xfffffffffffffffe) R9=scalar(id=1,smin=smin32=0,smax=umax=smax32=umax32=53,var_off=(0x0; 0x3f)) R10=fp0
+; bpf_printk("EXPLOIT BOUNDS EXCEEDED: Truncated ptr %p outside bounds (data_end=%p)",
+93: (18) r1 = 0xffff9c531b8becf9      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=937)
+95: (b7) r2 = 71                      ; R2_w=71
+96: (bf) r3 = r7                      ; R3_w=pkt(off=54,r=0) R7=pkt(off=54,r=0)
+97: (bf) r4 = r6                      ; R4_w=pkt_end() R6=pkt_end()
+98: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 98 first_idx 93 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 97: (bf) r4 = r6
+mark_precise: frame0: regs=r2 stack= before 96: (bf) r3 = r7
+mark_precise: frame0: regs=r2 stack= before 95: (b7) r2 = 71
+99: R0_w=scalar()
+; bpf_printk("EXPLOIT NOTE: This proves truncation attack worked - ptr too far wrong");
+99: (18) r1 = 0xffff9c531b8bed40      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1008)
+101: (b7) r2 = 71                     ; R2_w=71
+102: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 102 first_idx 93 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 101: (b7) r2 = 71
+103: R0=scalar()
+; bpf_printk("DIAGNOSTIC: Bounds check FAILED because:");
+103: (18) r1 = 0xffff9c531b8bed87     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1079)
+105: (b7) r2 = 41                     ; R2_w=41
+106: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 106 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 105: (b7) r2 = 41
+107: R0_w=scalar()
+; bpf_printk("  - calculated_ptr + 4 = %p", calculated_ptr + 4);
+107: (18) r1 = 0xffff9c531b8bedb0     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1120)
+109: (b7) r2 = 28                     ; R2_w=28
+110: (bf) r3 = r8                     ; R3_w=pkt(off=58,r=0xfffffffffffffffe) R8=pkt(off=58,r=0xfffffffffffffffe)
+111: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 111 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 110: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 109: (b7) r2 = 28
+112: R0_w=scalar()
+; bpf_printk("  - data_end = %p", data_end);
+112: (18) r1 = 0xffff9c531b8bedcc     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1148)
+114: (b7) r2 = 18                     ; R2_w=18
+115: (bf) r3 = r6                     ; R3_w=pkt_end() R6=pkt_end()
+116: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 116 first_idx 103 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 115: (bf) r3 = r6
+mark_precise: frame0: regs=r2 stack= before 114: (b7) r2 = 18
+117: R0=scalar()
+; bpf_printk("  - Condition: %p <= %p is FALSE", calculated_ptr + 4, data_end);
+117: (18) r1 = 0xffff9c531b8bedde     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1166)
+119: (b7) r2 = 33                     ; R2_w=33
+120: (bf) r3 = r8                     ; R3_w=pkt(off=58,r=0xfffffffffffffffe) R8=pkt(off=58,r=0xfffffffffffffffe)
+121: (bf) r4 = r6                     ; R4_w=pkt_end() R6=pkt_end()
+122: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 122 first_idx 117 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 121: (bf) r4 = r6
+mark_precise: frame0: regs=r2 stack= before 120: (bf) r3 = r8
+mark_precise: frame0: regs=r2 stack= before 119: (b7) r2 = 33
+123: R0_w=scalar()
+; bpf_printk("DIAGNOSTIC: This is GOOD for security - verifier caught the wrong pointer!");
+123: (18) r1 = 0xffff9c531b8bedff     ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=1199)
+125: (b7) r2 = 75                     ; R2_w=75
+126: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 126 first_idx 117 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 125: (b7) r2 = 75
+127: R0=scalar()
+127: (05) goto pc+12
+140: safe
+
+from 56 to 63: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(r=0) R9=scalar(id=1,umin=54) R10=fp0
+63: R0=scalar() R6=pkt_end() R7=pkt(off=54,r=0) R8=pkt(r=0) R9=scalar(id=1,umin=54) R10=fp0
+; bpf_printk("DIAGNOSTIC: Within reasonable range of original packet");
+63: (18) r1 = 0xffff9c531b8beb48      ; R1_w=map_value(map=bootstra.rodata,ks=4,vs=1274,off=504)
+65: (b7) r2 = 55                      ; R2_w=55
+66: (85) call bpf_trace_printk#6
+mark_precise: frame0: last_idx 66 first_idx 56 subseq_idx -1 
+mark_precise: frame0: regs=r2 stack= before 65: (b7) r2 = 55
+67: R0_w=scalar()
+; if (calculated_ptr + 4 <= data_end) {
+67: (bf) r8 = r7                      ; R7=pkt(off=54,r=0) R8_w=pkt(off=54,r=0)
+68: (07) r8 += 4
+69: safe
+processed 133 insns (limit 1000000) max_states_per_insn 1 total_states 12 peak_states 12 mark_read 3
+-- END PROG LOAD LOG --
